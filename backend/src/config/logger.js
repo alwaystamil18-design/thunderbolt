@@ -1,4 +1,4 @@
-import { env } from './env.js';
+import { env } from './env.js';    
 
 const LEVEL_ORDER = { debug: 10, info: 20, warn: 30, error: 40 };
 const threshold = LEVEL_ORDER[env.LOG_LEVEL] ?? LEVEL_ORDER.info;
